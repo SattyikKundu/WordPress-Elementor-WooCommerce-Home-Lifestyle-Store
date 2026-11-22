@@ -1,0 +1,65 @@
+# ============================================================
+# WordPress / Elementor / WooCommerce - Git Attributes
+# ============================================================
+
+# Automatically normalize text files in Git
+* text=auto
+
+# Source code: consistent LF line endings
+*.php text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+*.xml text eol=lf
+
+# Documentation and configuration
+*.md text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+*.htm text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+*.editorconfig text eol=lf
+
+# Windows scripts: CRLF line endings
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary assets: never apply line-ending conversion
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.svg text eol=lf
+*.pdf binary
+*.zip binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+
+# LibreOffice documents
+*.odt binary
+*.ods binary
+*.odp binary
+
+# Microsoft Office documents
+*.docx binary
+*.xlsx binary
+*.pptx binary
+
+# Database and archive files
+*.sqlite binary
+*.sqlite3 binary
+*.gz binary
+*.tar binary
