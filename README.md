@@ -186,3 +186,17 @@ This project is intended to demonstrate transferable freelance development skill
 - Testing, documentation, and controlled deployment
 
 The storefront is fictional and is not presented as a completed client engagement.
+
+## Local development with Laragon
+
+Keep WordPress core and the database outside this repository, under Laragon's `www/home-lifestyle-store` and database directories. Start Apache and MySQL, then open the local site. Install WP-CLI separately under `bin/wp-cli/wp-cli.phar`. The `.env.example` file is illustrative; WordPress uses its local `wp-config.php`.
+
+From the repository root in PowerShell:
+
+```powershell
+. .\scripts\local-setup\Initialize-LocalEnvironment.ps1
+.\scripts\local-setup\Test-LocalEnvironment.ps1
+.\scripts\qa\Test-WordPressEnvironment.ps1
+```
+
+The sync script supports first deployment of explicitly named repository-owned packages, with `-WhatIf` for preview. It refuses existing destinations; updates require review. Keep credentials, local CA bundles and machine-specific configuration outside Git. Local HTTPS requires a trusted certificate; do not bypass certificate verification. The current baseline uses HTTP for local development only.
