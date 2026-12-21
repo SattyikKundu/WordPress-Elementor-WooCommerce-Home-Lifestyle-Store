@@ -200,3 +200,9 @@ From the repository root in PowerShell:
 ```
 
 The sync script supports first deployment of explicitly named repository-owned packages, with `-WhatIf` for preview. It refuses existing destinations; updates require review. Keep credentials, local CA bundles and machine-specific configuration outside Git. Local HTTPS requires a trusted certificate; do not bypass certificate verification. The current baseline uses HTTP for local development only.
+
+## Hosted deployment baseline
+
+The provisional target is AccuWeb WordPress Startup Plus Plus with per-domain PHP 8.4 and MariaDB 10.11. Actual domain allowance, effective web PHP settings, extensions, backups and deployment access must be verified before release. Use a separate document root, database and database user; do not modify another hosted site or overwrite its database. Configure trusted HTTPS before public release. Keep credentials and database exports outside Git.
+
+From the repository root, run `./scripts/deployment/New-DeploymentPackage.ps1` to archive committed custom plugin and child-theme source. The archive is not a full WordPress backup or an installable plugin ZIP. Review its contents for secrets and completeness before manually deploying packages. Generated archives default to the ignored `.local/deployment` directory. An empty source baseline produces no archive. Database migration, URL replacement and hosted acceptance are separate release steps.
