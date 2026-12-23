@@ -1,0 +1,77 @@
+{
+    "global-color-palette":  {
+                                 "palette":  [
+                                                 "#365C48",
+                                                 "#26352E",
+                                                 "#26352E",
+                                                 "#526158",
+                                                 "#FAF8F3",
+                                                 "#FFFFFF",
+                                                 "#D4D9D1",
+                                                 "#FAF8F3",
+                                                 "#26352E"
+                                             ],
+                                 "flag":  false
+                             },
+    "theme-color":  "var(--ast-global-color-0)",
+    "text-color":  "var(--ast-global-color-3)",
+    "link-color":  "var(--ast-global-color-0)",
+    "link-h-color":  "var(--ast-global-color-1)",
+    "body-font-family":  "\u0027Inter\u0027, sans-serif",
+    "body-font-weight":  "inherit",
+    "body-line-height":  "1.65",
+    "headings-font-family":  "Georgia",
+    "headings-font-weight":  "600",
+    "site-content-width":  1200,
+    "button-color":  "#ffffff",
+    "button-bg-color":  "#365c48",
+    "button-h-color":  "#ffffff",
+    "button-bg-h-color":  "#26352e",
+    "button-radius":  50,
+    "button-radius-fields":  {
+                                 "desktop":  {
+                                                 "top":  "8",
+                                                 "right":  "8",
+                                                 "bottom":  "8",
+                                                 "left":  "8"
+                                             },
+                                 "tablet":  {
+                                                "top":  "",
+                                                "right":  "",
+                                                "bottom":  "",
+                                                "left":  ""
+                                            },
+                                 "mobile":  {
+                                                "top":  "",
+                                                "right":  "",
+                                                "bottom":  "",
+                                                "left":  ""
+                                            },
+                                 "desktop-unit":  "px",
+                                 "tablet-unit":  "px",
+                                 "mobile-unit":  "px"
+                             },
+    "secondary-button-radius-fields":  {
+                                           "desktop":  {
+                                                           "top":  "8",
+                                                           "right":  "8",
+                                                           "bottom":  "8",
+                                                           "left":  "8"
+                                                       },
+                                           "tablet":  {
+                                                          "top":  "",
+                                                          "right":  "",
+                                                          "bottom":  "",
+                                                          "left":  ""
+                                                      },
+                                           "mobile":  {
+                                                          "top":  "",
+                                                          "right":  "",
+                                                          "bottom":  "",
+                                                          "left":  ""
+                                                      },
+                                           "desktop-unit":  "px",
+                                           "tablet-unit":  "px",
+                                           "mobile-unit":  "px"
+                                       }
+}

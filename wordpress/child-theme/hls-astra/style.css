@@ -1,0 +1,33 @@
+/*
+Theme Name: Home Lifestyle Essentials
+Template: astra
+Version: 0.1.0
+License: GPL-2.0-or-later
+Text Domain: hls-astra
+*/
+:root {
+  --hls-ink: #26352e;
+  --hls-muted: #526158;
+  --hls-paper: #faf8f3;
+  --hls-surface: #ffffff;
+  --hls-accent: #365c48;
+  --hls-border: #d4d9d1;
+  --hls-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --hls-space-1: 0.5rem;
+  --hls-space-2: 1rem;
+  --hls-space-3: 1.5rem;
+  --hls-space-4: 2rem;
+  --hls-space-5: 3rem;
+  --hls-radius: 0.5rem;
+  --hls-content-width: 75rem;
+}
+/* Opt-in styles: do not override vendor checkout or editor controls. */
+.hls-section {
+  color: var(--hls-ink);
+  background: var(--hls-paper);
+  font-family: var(--hls-font);
+  padding: clamp(1rem, 4vw, 3rem);
+}
+.hls-container { max-width: var(--hls-content-width); margin-inline: auto; }
+.hls-card { background: var(--hls-surface); border: 1px solid var(--hls-border); border-radius: var(--hls-radius); padding: var(--hls-space-3); }
+.hls-section a:focus-visible { outline: 3px solid var(--hls-accent); outline-offset: 4px; }
