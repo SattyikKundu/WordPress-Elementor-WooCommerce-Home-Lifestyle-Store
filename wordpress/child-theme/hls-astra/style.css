@@ -1,7 +1,7 @@
 /*
 Theme Name: Home Lifestyle Essentials
 Template: astra
-Version: 0.1.0
+Version: 0.2.0
 License: GPL-2.0-or-later
 Text Domain: hls-astra
 */
@@ -31,3 +31,25 @@ Text Domain: hls-astra
 .hls-container { max-width: var(--hls-content-width); margin-inline: auto; }
 .hls-card { background: var(--hls-surface); border: 1px solid var(--hls-border); border-radius: var(--hls-radius); padding: var(--hls-space-3); }
 .hls-section a:focus-visible { outline: 3px solid var(--hls-accent); outline-offset: 4px; }
+
+/* Editorial storefront only. Decorative artwork uses local, original CSS shapes. */
+.hls-hero { --hls-art: #dce5d7; }
+.hls-hero .elementor-heading-title { font-size: clamp(2rem, 4.5vw, 4rem); line-height: 1.12; }
+.hls-hero::before, .hls-collection-card::before {
+  content: ""; display: block; width: 100%; min-height: 150px; border-radius: var(--hls-radius);
+  background: radial-gradient(ellipse at 68% 35%, #faf8f3 0 13%, transparent 14%),
+    linear-gradient(145deg, transparent 45%, #a4b29d 46% 63%, transparent 64%),
+    linear-gradient(35deg, #d4b99b 0 30%, var(--hls-art, #dce5d7) 31% 100%);
+  flex-shrink: 0;
+}
+.hls-hero::before { min-height: clamp(180px, 27vw, 340px); }
+.hls-art-home-decor { --hls-art: #e7d8c7; }
+.hls-art-workspace-essentials { --hls-art: #cbd9d4; }
+.hls-art-stationery { --hls-art: #e6d7df; }
+.hls-art-home-organization { --hls-art: #dedfc8; }
+.hls-collection-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--hls-space-3); }
+.hls-collection-card { width: 100% !important; min-width: 0; padding: var(--hls-space-3); border: 1px solid var(--hls-border); border-radius: var(--hls-radius); background: var(--hls-surface); }
+.hls-collection-card .elementor-heading-title { font-size: clamp(1.25rem, 2vw, 1.75rem); }
+.hls-section .elementor-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+#collections { scroll-margin-top: 5rem; }
+@media (max-width: 767px) { .hls-collection-grid { grid-template-columns: minmax(0, 1fr); } }

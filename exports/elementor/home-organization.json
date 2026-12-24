@@ -1,0 +1,124 @@
+{
+  "version": "0.4",
+  "title": "Home Organization",
+  "type": "page",
+  "content": [
+    {
+      "id": "9ac274aa",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FAF8F3",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section hls-hero hls-art-home-organization"
+      },
+      "elements": [
+        {
+          "id": "fb856002",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Home Organization",
+            "header_size": "h1",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "cbf7ea21",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Bring order to the things you use every day.</p>",
+            "text_color": "#526158"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "c63fc4e0",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section"
+      },
+      "elements": [
+        {
+          "id": "c82d831c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Thoughtful everyday choices",
+            "header_size": "h2",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "363f594a",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Explore practical ideas for making your space work better for you.</p>",
+            "text_color": "#526158"
+          },
+          "elements": []
+        },
+        {
+          "id": "e1ecbf6f",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Explore all collections",
+            "link": {
+              "url": "/#collections"
+            },
+            "background_color": "#365C48",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}

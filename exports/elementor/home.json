@@ -1,0 +1,489 @@
+{
+  "version": "0.4",
+  "title": "Home",
+  "type": "page",
+  "content": [
+    {
+      "id": "63f43672",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FAF8F3",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section hls-hero hls-art-home"
+      },
+      "elements": [
+        {
+          "id": "bfdb1abe",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Make room for better living.",
+            "header_size": "h1",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "e1a24e8e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Thoughtfully selected essentials for comfortable, organized and inspiring everyday spaces.</p>",
+            "text_color": "#526158"
+          },
+          "elements": []
+        },
+        {
+          "id": "4db634a3",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Explore collections",
+            "link": {
+              "url": "#collections"
+            },
+            "button_background_color": "#365C48",
+            "background_color": "#365C48",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "ab5e077c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section hls-collections",
+        "_element_id": "collections"
+      },
+      "elements": [
+        {
+          "id": "35305f70",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Shop by collection",
+            "header_size": "h2",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "6b865bbe",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "css_classes": "hls-collection-grid"
+          },
+          "elements": [
+            {
+              "id": "270f75f9",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1200,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_direction_mobile": "column",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "40",
+                  "right": "24",
+                  "bottom": "40",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "hls-collection-card hls-art-home-decor"
+              },
+              "elements": [
+                {
+                  "id": "95350c4a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Home Decor",
+                    "header_size": "h3",
+                    "title_color": "#26352E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Georgia"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "4cac29b5",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Create a welcoming space with simple, considered accents.</p>",
+                    "text_color": "#526158"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "90997a60",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Explore collection",
+                    "link": {
+                      "url": "/home-decor/"
+                    },
+                    "background_color": "#365C48",
+                    "button_text_color": "#FFFFFF"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "2a0ee177",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1200,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_direction_mobile": "column",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "40",
+                  "right": "24",
+                  "bottom": "40",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "hls-collection-card hls-art-workspace-essentials"
+              },
+              "elements": [
+                {
+                  "id": "02850e73",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Workspace Essentials",
+                    "header_size": "h3",
+                    "title_color": "#26352E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Georgia"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c7f39d9b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Make everyday work feel more organized and comfortable.</p>",
+                    "text_color": "#526158"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "cf53d782",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Explore collection",
+                    "link": {
+                      "url": "/workspace-essentials/"
+                    },
+                    "background_color": "#365C48",
+                    "button_text_color": "#FFFFFF"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "aabf742b",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1200,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_direction_mobile": "column",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "40",
+                  "right": "24",
+                  "bottom": "40",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "hls-collection-card hls-art-stationery"
+              },
+              "elements": [
+                {
+                  "id": "ee2ec6c2",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Stationery",
+                    "header_size": "h3",
+                    "title_color": "#26352E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Georgia"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1faf8023",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Make space for notes, plans and creative ideas.</p>",
+                    "text_color": "#526158"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e2887138",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Explore collection",
+                    "link": {
+                      "url": "/stationery/"
+                    },
+                    "background_color": "#365C48",
+                    "button_text_color": "#FFFFFF"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "da9acaf4",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "content_width": "full",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1200,
+                  "sizes": []
+                },
+                "flex_direction": "column",
+                "flex_direction_mobile": "column",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "40",
+                  "right": "24",
+                  "bottom": "40",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "hls-collection-card hls-art-home-organization"
+              },
+              "elements": [
+                {
+                  "id": "435483f3",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Home Organization",
+                    "header_size": "h3",
+                    "title_color": "#26352E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Georgia"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "24d00449",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Bring order to the things you use every day.</p>",
+                    "text_color": "#526158"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "69aaa2b0",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Explore collection",
+                    "link": {
+                      "url": "/home-organization/"
+                    },
+                    "background_color": "#365C48",
+                    "button_text_color": "#FFFFFF"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "603508f7",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FAF8F3",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section"
+      },
+      "elements": [
+        {
+          "id": "7b9aa27d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Designed for everyday life",
+            "header_size": "h2",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "4af7a075",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Our approach brings together useful objects, calm spaces and simple routines.</p>",
+            "text_color": "#526158"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "49ac4834",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section"
+      },
+      "elements": [
+        {
+          "id": "18e9abc2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "From the journal",
+            "header_size": "h2",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "e3208c2e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Ideas for creating a more thoughtful home and workspace. Articles will be added as the journal develops.</p>",
+            "text_color": "#526158"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}
