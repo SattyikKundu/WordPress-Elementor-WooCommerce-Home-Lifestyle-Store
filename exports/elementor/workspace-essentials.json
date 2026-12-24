@@ -1,0 +1,124 @@
+{
+  "version": "0.4",
+  "title": "Workspace Essentials",
+  "type": "page",
+  "content": [
+    {
+      "id": "69e30aea",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FAF8F3",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section hls-hero hls-art-workspace-essentials"
+      },
+      "elements": [
+        {
+          "id": "176a5d82",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Workspace Essentials",
+            "header_size": "h1",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "ebbe1633",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Make everyday work feel more organized and comfortable.</p>",
+            "text_color": "#526158"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "190a0da6",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_direction_mobile": "column",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "40",
+          "left": "24",
+          "isLinked": false
+        },
+        "css_classes": "hls-section"
+      },
+      "elements": [
+        {
+          "id": "113f2a92",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Thoughtful everyday choices",
+            "header_size": "h2",
+            "title_color": "#26352E",
+            "typography_typography": "custom",
+            "typography_font_family": "Georgia"
+          },
+          "elements": []
+        },
+        {
+          "id": "696aa0ef",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Explore practical ideas for making your space work better for you.</p>",
+            "text_color": "#526158"
+          },
+          "elements": []
+        },
+        {
+          "id": "02813c41",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Explore all collections",
+            "link": {
+              "url": "/#collections"
+            },
+            "background_color": "#365C48",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": []
+}
