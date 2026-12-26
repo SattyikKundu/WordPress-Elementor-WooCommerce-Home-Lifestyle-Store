@@ -1,0 +1,89 @@
+{
+  "primary": [
+    [
+      "home",
+      "Home"
+    ],
+    [
+      "shop",
+      "Shop"
+    ],
+    [
+      "home-decor",
+      "Home Decor"
+    ],
+    [
+      "workspace-essentials",
+      "Workspace Essentials"
+    ],
+    [
+      "stationery",
+      "Stationery"
+    ],
+    [
+      "home-organization",
+      "Home Organization"
+    ],
+    [
+      "about",
+      "About"
+    ],
+    [
+      "contact",
+      "Contact"
+    ],
+    [
+      "my-account",
+      "My Account"
+    ],
+    [
+      "cart",
+      "Cart"
+    ]
+  ],
+  "footer": [
+    [
+      "about",
+      "About Us"
+    ],
+    [
+      "contact",
+      "Contact"
+    ],
+    [
+      "faq",
+      "Frequently Asked Questions"
+    ],
+    [
+      "shipping-policy",
+      "Shipping Policy"
+    ],
+    [
+      "terms-and-conditions",
+      "Terms and Conditions"
+    ],
+    [
+      "demo-store-notice",
+      "Demonstration Store Notice"
+    ],
+    [
+      "privacy-policy",
+      "Privacy Policy"
+    ],
+    [
+      "refund_returns",
+      "Refund and Returns Policy"
+    ]
+  ],
+  "locations": {
+    "primary": "HLS Primary",
+    "mobile_menu": "HLS Primary",
+    "footer_menu": "HLS Footer"
+  },
+  "parents": {
+    "home-decor": "shop",
+    "workspace-essentials": "shop",
+    "stationery": "shop",
+    "home-organization": "shop"
+  }
+}
