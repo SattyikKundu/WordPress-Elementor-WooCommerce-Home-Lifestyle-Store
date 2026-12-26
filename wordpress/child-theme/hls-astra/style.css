@@ -1,7 +1,7 @@
 /*
 Theme Name: Home Lifestyle Essentials
 Template: astra
-Version: 0.2.0
+Version: 0.3.0
 License: GPL-2.0-or-later
 Text Domain: hls-astra
 */
@@ -53,3 +53,6 @@ Text Domain: hls-astra
 .hls-section .elementor-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
 #collections { scroll-margin-top: 5rem; }
 @media (max-width: 767px) { .hls-collection-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Visible focus for native navigation and form controls. */
+#masthead a:focus-visible, #masthead button:focus-visible, #colophon a:focus-visible, .entry-content :is(a,button,input,textarea,select):focus-visible { outline: 3px solid #365c48; outline-offset: 3px; box-shadow: 0 0 0 2px #fff; }
