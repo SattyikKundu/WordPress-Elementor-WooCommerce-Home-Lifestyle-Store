@@ -1,124 +1,154 @@
 {
-  "version": "0.4",
-  "title": "Stationery",
-  "type": "page",
-  "content": [
-    {
-      "id": "c6c5d772",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FAF8F3",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section hls-hero hls-art-stationery"
-      },
-      "elements": [
-        {
-          "id": "740e50d3",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Stationery",
-            "header_size": "h1",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "952ce7b4",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Make space for notes, plans and creative ideas.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        }
-      ]
-    },
-    {
-      "id": "6fc65a68",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section"
-      },
-      "elements": [
-        {
-          "id": "4a268393",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Thoughtful everyday choices",
-            "header_size": "h2",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "66280d31",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Explore practical ideas for making your space work better for you.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        },
-        {
-          "id": "696c1fbf",
-          "elType": "widget",
-          "widgetType": "button",
-          "settings": {
-            "text": "Explore all collections",
-            "link": {
-              "url": "/#collections"
-            },
-            "background_color": "#365C48",
-            "button_text_color": "#FFFFFF"
-          },
-          "elements": []
-        }
-      ]
-    }
-  ],
-  "page_settings": []
+    "content":  [
+                    {
+                        "id":  "f9bceb60",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FAF8F3",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section hls-hero hls-art-stationery"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "4f7c252e",
+                                             "settings":  {
+                                                              "title":  "Stationery",
+                                                              "header_size":  "h1",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "be2ad1f1",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eMake space for notes, plans and creative ideas.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "e932e29c",
+                                             "settings":  {
+                                                              "shortcode":  "[products category=\"stationery\" limit=\"4\" columns=\"4\"]"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "shortcode",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    },
+                    {
+                        "id":  "55f081ac",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FFFFFF",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "946da4d4",
+                                             "settings":  {
+                                                              "title":  "Thoughtful everyday choices",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "41211558",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eExplore practical ideas for making your space work better for you.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "73b3cf7",
+                                             "settings":  {
+                                                              "text":  "Explore all collections",
+                                                              "link":  {
+                                                                           "url":  "/#collections"
+                                                                       },
+                                                              "background_color":  "#365C48",
+                                                              "button_text_color":  "#FFFFFF"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "button",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    }
+                ],
+    "page_settings":  {
+                          "hide_title":  "yes"
+                      },
+    "version":  "0.4",
+    "title":  "HLS — Stationery — Catalog",
+    "type":  "page"
 }

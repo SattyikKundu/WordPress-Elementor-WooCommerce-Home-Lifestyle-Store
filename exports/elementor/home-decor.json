@@ -1,124 +1,154 @@
 {
-  "version": "0.4",
-  "title": "Home Decor",
-  "type": "page",
-  "content": [
-    {
-      "id": "15bd41c4",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FAF8F3",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section hls-hero hls-art-home-decor"
-      },
-      "elements": [
-        {
-          "id": "b612713c",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Home Decor",
-            "header_size": "h1",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "31d3c7fa",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Create a welcoming space with simple, considered accents.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        }
-      ]
-    },
-    {
-      "id": "87480721",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section"
-      },
-      "elements": [
-        {
-          "id": "6388b22d",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Thoughtful everyday choices",
-            "header_size": "h2",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "d5b6b31d",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Explore practical ideas for making your space work better for you.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        },
-        {
-          "id": "8dbd7905",
-          "elType": "widget",
-          "widgetType": "button",
-          "settings": {
-            "text": "Explore all collections",
-            "link": {
-              "url": "/#collections"
-            },
-            "background_color": "#365C48",
-            "button_text_color": "#FFFFFF"
-          },
-          "elements": []
-        }
-      ]
-    }
-  ],
-  "page_settings": []
+    "content":  [
+                    {
+                        "id":  "a364966c",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FAF8F3",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section hls-hero hls-art-home-decor"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "59091dd2",
+                                             "settings":  {
+                                                              "title":  "Home Decor",
+                                                              "header_size":  "h1",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "c70df87a",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eCreate a welcoming space with simple, considered accents.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "a0e06937",
+                                             "settings":  {
+                                                              "shortcode":  "[products category=\"home-decor\" limit=\"4\" columns=\"4\"]"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "shortcode",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    },
+                    {
+                        "id":  "c42adb3f",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FFFFFF",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "105fd696",
+                                             "settings":  {
+                                                              "title":  "Thoughtful everyday choices",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "b3880826",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eExplore practical ideas for making your space work better for you.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "aa4b6e9b",
+                                             "settings":  {
+                                                              "text":  "Explore all collections",
+                                                              "link":  {
+                                                                           "url":  "/#collections"
+                                                                       },
+                                                              "background_color":  "#365C48",
+                                                              "button_text_color":  "#FFFFFF"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "button",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    }
+                ],
+    "page_settings":  {
+                          "hide_title":  "yes"
+                      },
+    "version":  "0.4",
+    "title":  "HLS — Home Decor — Catalog",
+    "type":  "page"
 }

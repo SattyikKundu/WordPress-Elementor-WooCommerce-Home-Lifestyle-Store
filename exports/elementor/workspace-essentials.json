@@ -1,124 +1,154 @@
 {
-  "version": "0.4",
-  "title": "Workspace Essentials",
-  "type": "page",
-  "content": [
-    {
-      "id": "69e30aea",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FAF8F3",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section hls-hero hls-art-workspace-essentials"
-      },
-      "elements": [
-        {
-          "id": "176a5d82",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Workspace Essentials",
-            "header_size": "h1",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "ebbe1633",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Make everyday work feel more organized and comfortable.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        }
-      ]
-    },
-    {
-      "id": "190a0da6",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section"
-      },
-      "elements": [
-        {
-          "id": "113f2a92",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Thoughtful everyday choices",
-            "header_size": "h2",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "696aa0ef",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Explore practical ideas for making your space work better for you.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        },
-        {
-          "id": "02813c41",
-          "elType": "widget",
-          "widgetType": "button",
-          "settings": {
-            "text": "Explore all collections",
-            "link": {
-              "url": "/#collections"
-            },
-            "background_color": "#365C48",
-            "button_text_color": "#FFFFFF"
-          },
-          "elements": []
-        }
-      ]
-    }
-  ],
-  "page_settings": []
+    "content":  [
+                    {
+                        "id":  "bb12d64f",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FAF8F3",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section hls-hero hls-art-workspace-essentials"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "451a166d",
+                                             "settings":  {
+                                                              "title":  "Workspace Essentials",
+                                                              "header_size":  "h1",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "a9ce1a79",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eMake everyday work feel more organized and comfortable.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "143bf106",
+                                             "settings":  {
+                                                              "shortcode":  "[products category=\"workspace-essentials\" limit=\"4\" columns=\"4\"]"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "shortcode",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    },
+                    {
+                        "id":  "323395b9",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FFFFFF",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "a8b75dc2",
+                                             "settings":  {
+                                                              "title":  "Thoughtful everyday choices",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "85a05410",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eExplore practical ideas for making your space work better for you.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "daa7515f",
+                                             "settings":  {
+                                                              "text":  "Explore all collections",
+                                                              "link":  {
+                                                                           "url":  "/#collections"
+                                                                       },
+                                                              "background_color":  "#365C48",
+                                                              "button_text_color":  "#FFFFFF"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "button",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    }
+                ],
+    "page_settings":  {
+                          "hide_title":  "yes"
+                      },
+    "version":  "0.4",
+    "title":  "HLS — Workspace Essentials — Catalog",
+    "type":  "page"
 }
