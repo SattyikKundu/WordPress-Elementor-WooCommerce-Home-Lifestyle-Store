@@ -1,0 +1,260 @@
+{
+  "categories": [
+    {
+      "slug": "home-decor",
+      "name": "Home Decor"
+    },
+    {
+      "slug": "workspace-essentials",
+      "name": "Workspace Essentials"
+    },
+    {
+      "slug": "stationery",
+      "name": "Stationery"
+    },
+    {
+      "slug": "home-organization",
+      "name": "Home Organization"
+    }
+  ],
+  "attributes": {
+    "finish": [
+      "Natural",
+      "Walnut"
+    ],
+    "size": [
+      "A5",
+      "A6"
+    ],
+    "color": [
+      "Sand",
+      "Sage"
+    ]
+  },
+  "products": [
+    {
+      "sku": "HLS-HD-001",
+      "name": "Wooden Display Frame",
+      "category": "home-decor",
+      "type": "variable",
+      "price": "12.00",
+      "stock": 12,
+      "description": "Wooden Display Frame for everyday home decor. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "attribute": "finish",
+      "variations": [
+        {
+          "sku": "HLS-HD-001-1",
+          "value": "Natural",
+          "price": "18.00",
+          "stock": 8
+        },
+        {
+          "sku": "HLS-HD-001-2",
+          "value": "Walnut",
+          "price": "22.00",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "sku": "HLS-HD-002",
+      "name": "Ceramic Bud Vase",
+      "category": "home-decor",
+      "type": "simple",
+      "price": "17.00",
+      "stock": 13,
+      "description": "Ceramic Bud Vase for everyday home decor. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "sale": "10.00"
+    },
+    {
+      "sku": "HLS-HD-003",
+      "name": "Woven Cushion Cover",
+      "category": "home-decor",
+      "type": "simple",
+      "price": "22.00",
+      "stock": 14,
+      "description": "Woven Cushion Cover for everyday home decor. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    },
+    {
+      "sku": "HLS-HD-004",
+      "name": "Decorative Tray",
+      "category": "home-decor",
+      "type": "simple",
+      "price": "27.00",
+      "stock": 0,
+      "description": "Decorative Tray for everyday home decor. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    },
+    {
+      "sku": "HLS-WE-001",
+      "name": "Desktop Monitor Stand",
+      "category": "workspace-essentials",
+      "type": "variable",
+      "price": "15.00",
+      "stock": 12,
+      "description": "Desktop Monitor Stand for everyday workspace essentials. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "attribute": "finish",
+      "variations": [
+        {
+          "sku": "HLS-WE-001-1",
+          "value": "Natural",
+          "price": "21.00",
+          "stock": 8
+        },
+        {
+          "sku": "HLS-WE-001-2",
+          "value": "Walnut",
+          "price": "25.00",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "sku": "HLS-WE-002",
+      "name": "Desk Mat",
+      "category": "workspace-essentials",
+      "type": "simple",
+      "price": "20.00",
+      "stock": 13,
+      "description": "Desk Mat for everyday workspace essentials. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "sale": "13.00"
+    },
+    {
+      "sku": "HLS-WE-003",
+      "name": "Pen Holder",
+      "category": "workspace-essentials",
+      "type": "simple",
+      "price": "25.00",
+      "stock": 14,
+      "description": "Pen Holder for everyday workspace essentials. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    },
+    {
+      "sku": "HLS-WE-004",
+      "name": "Cable Clips",
+      "category": "workspace-essentials",
+      "type": "simple",
+      "price": "30.00",
+      "stock": 0,
+      "description": "Cable Clips for everyday workspace essentials. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    },
+    {
+      "sku": "HLS-ST-001",
+      "name": "Everyday Notebook",
+      "category": "stationery",
+      "type": "variable",
+      "price": "18.00",
+      "stock": 12,
+      "description": "Everyday Notebook for everyday stationery. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "attribute": "size",
+      "variations": [
+        {
+          "sku": "HLS-ST-001-1",
+          "value": "A5",
+          "price": "24.00",
+          "stock": 8
+        },
+        {
+          "sku": "HLS-ST-001-2",
+          "value": "A6",
+          "price": "28.00",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "sku": "HLS-ST-002",
+      "name": "Weekly Planner",
+      "category": "stationery",
+      "type": "simple",
+      "price": "23.00",
+      "stock": 13,
+      "description": "Weekly Planner for everyday stationery. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "sale": "16.00"
+    },
+    {
+      "sku": "HLS-ST-003",
+      "name": "Note Cards",
+      "category": "stationery",
+      "type": "simple",
+      "price": "28.00",
+      "stock": 14,
+      "description": "Note Cards for everyday stationery. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    },
+    {
+      "sku": "HLS-ST-004",
+      "name": "Pencil Set",
+      "category": "stationery",
+      "type": "simple",
+      "price": "33.00",
+      "stock": 0,
+      "description": "Pencil Set for everyday stationery. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    },
+    {
+      "sku": "HLS-HO-001",
+      "name": "Storage Basket",
+      "category": "home-organization",
+      "type": "variable",
+      "price": "21.00",
+      "stock": 12,
+      "description": "Storage Basket for everyday home organization. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "attribute": "color",
+      "variations": [
+        {
+          "sku": "HLS-HO-001-1",
+          "value": "Sand",
+          "price": "27.00",
+          "stock": 8
+        },
+        {
+          "sku": "HLS-HO-001-2",
+          "value": "Sage",
+          "price": "31.00",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "sku": "HLS-HO-002",
+      "name": "Drawer Divider",
+      "category": "home-organization",
+      "type": "simple",
+      "price": "26.00",
+      "stock": 13,
+      "description": "Drawer Divider for everyday home organization. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied",
+      "sale": "19.00"
+    },
+    {
+      "sku": "HLS-HO-003",
+      "name": "Storage Box",
+      "category": "home-organization",
+      "type": "simple",
+      "price": "31.00",
+      "stock": 14,
+      "description": "Storage Box for everyday home organization. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    },
+    {
+      "sku": "HLS-HO-004",
+      "name": "Hook Set",
+      "category": "home-organization",
+      "type": "simple",
+      "price": "36.00",
+      "stock": 0,
+      "description": "Hook Set for everyday home organization. Synthetic portfolio product; no real purchase or fulfillment.",
+      "image_rights": "pending; no image supplied"
+    }
+  ]
+}

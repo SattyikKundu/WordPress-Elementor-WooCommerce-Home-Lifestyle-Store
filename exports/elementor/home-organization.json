@@ -1,124 +1,154 @@
 {
-  "version": "0.4",
-  "title": "Home Organization",
-  "type": "page",
-  "content": [
-    {
-      "id": "9ac274aa",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FAF8F3",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section hls-hero hls-art-home-organization"
-      },
-      "elements": [
-        {
-          "id": "fb856002",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Home Organization",
-            "header_size": "h1",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "cbf7ea21",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Bring order to the things you use every day.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        }
-      ]
-    },
-    {
-      "id": "c63fc4e0",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "content_width": "boxed",
-        "boxed_width": {
-          "unit": "px",
-          "size": 1200,
-          "sizes": []
-        },
-        "flex_direction": "column",
-        "flex_direction_mobile": "column",
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "padding": {
-          "unit": "px",
-          "top": "40",
-          "right": "24",
-          "bottom": "40",
-          "left": "24",
-          "isLinked": false
-        },
-        "css_classes": "hls-section"
-      },
-      "elements": [
-        {
-          "id": "c82d831c",
-          "elType": "widget",
-          "widgetType": "heading",
-          "settings": {
-            "title": "Thoughtful everyday choices",
-            "header_size": "h2",
-            "title_color": "#26352E",
-            "typography_typography": "custom",
-            "typography_font_family": "Georgia"
-          },
-          "elements": []
-        },
-        {
-          "id": "363f594a",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "settings": {
-            "editor": "<p>Explore practical ideas for making your space work better for you.</p>",
-            "text_color": "#526158"
-          },
-          "elements": []
-        },
-        {
-          "id": "e1ecbf6f",
-          "elType": "widget",
-          "widgetType": "button",
-          "settings": {
-            "text": "Explore all collections",
-            "link": {
-              "url": "/#collections"
-            },
-            "background_color": "#365C48",
-            "button_text_color": "#FFFFFF"
-          },
-          "elements": []
-        }
-      ]
-    }
-  ],
-  "page_settings": []
+    "content":  [
+                    {
+                        "id":  "10e7e5c8",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FAF8F3",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section hls-hero hls-art-home-organization"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "63de3d1f",
+                                             "settings":  {
+                                                              "title":  "Home Organization",
+                                                              "header_size":  "h1",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "cebb1394",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eBring order to the things you use every day.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "96560e4",
+                                             "settings":  {
+                                                              "shortcode":  "[products category=\"home-organization\" limit=\"4\" columns=\"4\"]"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "shortcode",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    },
+                    {
+                        "id":  "8fc7d8e8",
+                        "settings":  {
+                                         "boxed_width":  {
+                                                             "unit":  "px",
+                                                             "size":  1200,
+                                                             "sizes":  [
+
+                                                                       ]
+                                                         },
+                                         "flex_direction":  "column",
+                                         "flex_direction_mobile":  "column",
+                                         "background_background":  "classic",
+                                         "background_color":  "#FFFFFF",
+                                         "padding":  {
+                                                         "unit":  "px",
+                                                         "top":  "40",
+                                                         "right":  "24",
+                                                         "bottom":  "40",
+                                                         "left":  "24",
+                                                         "isLinked":  false
+                                                     },
+                                         "css_classes":  "hls-section"
+                                     },
+                        "elements":  [
+                                         {
+                                             "id":  "943d9fad",
+                                             "settings":  {
+                                                              "title":  "Thoughtful everyday choices",
+                                                              "title_color":  "#26352E",
+                                                              "typography_typography":  "custom",
+                                                              "typography_font_family":  "Georgia"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "heading",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "62d35914",
+                                             "settings":  {
+                                                              "editor":  "\u003cp\u003eExplore practical ideas for making your space work better for you.\u003c/p\u003e",
+                                                              "text_color":  "#526158"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "text-editor",
+                                             "elType":  "widget"
+                                         },
+                                         {
+                                             "id":  "725b1816",
+                                             "settings":  {
+                                                              "text":  "Explore all collections",
+                                                              "link":  {
+                                                                           "url":  "/#collections"
+                                                                       },
+                                                              "background_color":  "#365C48",
+                                                              "button_text_color":  "#FFFFFF"
+                                                          },
+                                             "elements":  [
+
+                                                          ],
+                                             "isInner":  false,
+                                             "widgetType":  "button",
+                                             "elType":  "widget"
+                                         }
+                                     ],
+                        "isInner":  false,
+                        "elType":  "container"
+                    }
+                ],
+    "page_settings":  {
+                          "hide_title":  "yes"
+                      },
+    "version":  "0.4",
+    "title":  "HLS — Home Organization — Catalog",
+    "type":  "page"
 }
