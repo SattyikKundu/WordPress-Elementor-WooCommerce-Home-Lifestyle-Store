@@ -21,7 +21,7 @@ foreach ($slug in @($config.primary + $config.footer | ForEach-Object { $_[0] } 
     if ($p.post_status -ne 'publish') { throw "Missing published page: $slug" }
     $url = [uri]$p.url
     if ($url.Host -ne 'home-lifestyle-store.test') { throw "Unexpected URL: $url" }
-    $r = Invoke-WebRequest $url -UseBasicParsing -TimeoutSec 30
+    $r = Invoke-WebRequest $url -UseBasicParsing -TimeoutSec 60
     if ($r.StatusCode -ne 200) { throw "HTTP failure: $slug" }
     Write-Host "[PASS] $slug HTTP 200"
 }

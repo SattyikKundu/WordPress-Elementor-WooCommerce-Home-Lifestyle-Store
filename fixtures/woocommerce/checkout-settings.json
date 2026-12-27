@@ -1,0 +1,23 @@
+{
+  "implementation": "classic-shortcodes",
+  "pages": {
+    "cart": "woocommerce_cart",
+    "checkout": "woocommerce_checkout",
+    "myaccount": "woocommerce_my_account"
+  },
+  "gateways": {
+    "bacs": "no",
+    "cheque": "no",
+    "cod": "yes"
+  },
+  "cod": {
+    "enabled": "yes",
+    "title": "Demo Payment — No Charge",
+    "description": "Demonstration checkout only. No money will be collected.",
+    "instructions": "This is a simulated portfolio order. No payment or physical shipment will occur.",
+    "enable_for_methods": [],
+    "enable_for_virtual": "no"
+  },
+  "scope": "local demonstration only",
+  "decision": "Native blocks evaluated; classic selected for theme presentation. Formal SR-CHK-002 deviation approval pending."
+}
