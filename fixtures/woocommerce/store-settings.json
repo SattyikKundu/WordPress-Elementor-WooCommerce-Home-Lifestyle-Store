@@ -1,0 +1,83 @@
+{
+  "options": {
+    "woocommerce_default_country": "US:CA",
+    "woocommerce_currency": "USD",
+    "woocommerce_calc_taxes": "yes",
+    "woocommerce_prices_include_tax": "no",
+    "woocommerce_enable_coupons": "yes",
+    "woocommerce_enable_guest_checkout": "yes",
+    "woocommerce_enable_checkout_login_reminder": "yes",
+    "woocommerce_enable_signup_and_login_from_checkout": "yes",
+    "woocommerce_enable_myaccount_registration": "yes",
+    "woocommerce_allowed_countries": "specific",
+    "woocommerce_specific_allowed_countries": [
+      "US"
+    ],
+    "woocommerce_ship_to_countries": "",
+    "woocommerce_tax_based_on": "shipping",
+    "woocommerce_coming_soon": "no"
+  },
+  "zones": [
+    {
+      "name": "Alaska and Hawaii",
+      "order": 0,
+      "locations": [
+        "state:US:AK",
+        "state:US:HI"
+      ],
+      "methods": {
+        "flat_rate": {
+          "cost": "14.95",
+          "tax_status": "none"
+        }
+      }
+    },
+    {
+      "name": "United States",
+      "order": 1,
+      "locations": [
+        "country:US"
+      ],
+      "methods": {
+        "flat_rate": {
+          "cost": "7.95",
+          "tax_status": "none"
+        },
+        "free_shipping": {
+          "requires": "min_amount",
+          "min_amount": "75",
+          "ignore_discounts": "no"
+        }
+      }
+    }
+  ],
+  "tax": {
+    "tax_rate_country": "US",
+    "tax_rate_state": "CA",
+    "tax_rate": "8.0000",
+    "tax_rate_name": "Demo Tax",
+    "tax_rate_shipping": "0"
+  },
+  "coupons": {
+    "welcome10": {
+      "discount_type": "percent",
+      "amount": 10,
+      "minimum_amount": 0,
+      "individual_use": true,
+      "free_shipping": false,
+      "exclude_sale_items": false,
+      "usage_limit": 0,
+      "usage_limit_per_user": 0
+    },
+    "save5": {
+      "discount_type": "fixed_cart",
+      "amount": 5,
+      "minimum_amount": 40,
+      "individual_use": true,
+      "free_shipping": false,
+      "exclude_sale_items": false,
+      "usage_limit": 0,
+      "usage_limit_per_user": 0
+    }
+  }
+}
