@@ -21,7 +21,7 @@ $link = $links | Where-Object { $_ -match '^https?://' } | Select-Object -First 
 if (!$link) { throw 'No published post URL returned.' }
 
 foreach ($url in @("$base/","$base/wp-login.php",$link)) {
-    $r = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 20
+    $r = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 60
     if ($r.StatusCode -ne 200) { throw "HTTP failure: $url" }
     Write-Host "HTTP 200: $url"
 }

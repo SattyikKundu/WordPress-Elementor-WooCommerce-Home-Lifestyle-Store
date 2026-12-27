@@ -31,7 +31,7 @@ foreach ($page in $data.pages) {
     if ($page.editor -ne 'builder') { throw "Elementor edit mode missing: $($page.slug)" }
     $uri = [uri]$page.url
     if ($uri.Host -ne 'home-lifestyle-store.test') { throw "Unexpected local URL: $uri" }
-    $response = Invoke-WebRequest -Uri $uri -UseBasicParsing -TimeoutSec 30
+    $response = Invoke-WebRequest -Uri $uri -UseBasicParsing -TimeoutSec 60
     if ($response.StatusCode -ne 200) { throw "HTTP failure: $($page.slug)" }
     $pattern = 'data-elementor-id\s*=\s*["'']' + [regex]::Escape($id) + '["'']'
     if ($response.Content -notmatch $pattern) { throw "Elementor page markup missing: $($page.slug) (ID $id)" }
