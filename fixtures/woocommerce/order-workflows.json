@@ -1,0 +1,41 @@
+{
+  "orders": [
+    {
+      "id": 273,
+      "status": "completed",
+      "customer": null,
+      "total": 81.83,
+      "refund": 0,
+      "tax": 5.48,
+      "shipping": 7.95,
+      "discount": 7.6,
+      "items": {
+        "HLS-HD-002": 1,
+        "HLS-WE-002": 1,
+        "HLS-ST-003": 1,
+        "HLS-WE-003": 1
+      },
+      "note": "Branch 10 lifecycle verification:"
+    },
+    {
+      "id": 274,
+      "status": "refunded",
+      "customer": "hls_demo_customer",
+      "total": 18.75,
+      "refund": 18.75,
+      "tax": 0.8,
+      "shipping": 7.95,
+      "discount": 0,
+      "items": {
+        "HLS-HD-002": 1
+      },
+      "note": "Branch 10 Shop Manager verification:"
+    }
+  ],
+  "stock": {
+    "HLS-HD-002": 12,
+    "HLS-WE-002": 12,
+    "HLS-ST-003": 13,
+    "HLS-WE-003": 13
+  }
+}
