@@ -1,9 +1,8 @@
-
 # WordPress, Elementor & WooCommerce — Home & Lifestyle Store
 
 A portfolio e-commerce application demonstrating WordPress development, Elementor page design, WooCommerce configuration, custom PHP enhancements, and professional website maintenance workflows.
 
-> **Project status:** In active development. The storefront, navigation, demonstration contact form, and synthetic product catalog are implemented and locally verified. Checkout, order management, additional custom plugin functionality, and production deployment remain under development.
+> **Project status:** In active development. The storefront, synthetic catalog, store settings, demonstration checkout, customer accounts, order administration, and local transactional email capture are implemented and locally verified. Additional custom plugin functionality, formal acceptance, and hosted deployment remain under development.
 
 ## Project Overview
 
@@ -92,7 +91,24 @@ The independent `home-lifestyle-contact` plugin provides a demonstration contact
 - Simulated test-message delivery.
 - Demonstration-specific contact information.
 
-Actual transactional email transport remains subject to subsequent implementation and verification.
+Actual external email transport remains unverified.
+
+### Commerce and Customer Workflows
+
+- US demonstration shipping zones, flat rates, free-shipping threshold, synthetic California tax and discount coupons.
+- Classic cart, checkout and My Account shortcodes with a no-charge demonstration payment method.
+- Guest and authenticated checkout, registration, account management and customer order isolation.
+- Shop Manager permission checks, order completion, private notes and manual refund with inventory reconciliation.
+
+### Local Transactional Email
+
+- Synthetic sender and administrative recipient configuration.
+- Local-only MU-plugin guard with approved synthetic recipients and sender/reply-to validation.
+- Multiline header compatibility, CC/BCC rejection and controlled failure handling.
+- Metadata-only capture outside the web root and repository; no message bodies or reset tokens retained.
+- Browser-triggered password reset and customer order-details notifications captured locally.
+
+The local guard must not be deployed to staging or production. SMTP and inbox delivery remain unverified.
 
 ### Development Automation
 
@@ -103,7 +119,8 @@ The repository includes utilities for:
 - Custom theme and plugin source synchronization.
 - Navigation and informational page installation.
 - Synthetic catalog import.
-- Catalog verification.
+- Catalog verification against explicit inventory baselines.
+- Store, checkout, account, order and transactional email regression checks.
 - Storefront and navigation regression checks.
 - Custom source deployment package generation.
 
@@ -118,10 +135,10 @@ The repository includes utilities for:
 | Elementor storefront | Implemented |
 | Navigation and contact functionality | Implemented |
 | Product catalog and fixtures | Implemented |
-| WooCommerce store settings | Planned |
-| Cart and checkout workflows | Planned |
-| Order and customer account workflows | Planned |
-| Transactional email integration | Planned |
+| WooCommerce store settings | Implemented locally |
+| Cart and checkout workflows | Implemented locally |
+| Order and customer account workflows | Implemented locally |
+| Transactional email integration | Implemented locally |
 | Modular custom plugin development | Planned |
 | Editorial content and SEO | Planned |
 | Multilingual feasibility | Planned |
@@ -134,17 +151,13 @@ Implementation status does not imply complete requirements acceptance or product
 
 ## Planned Functionality
 
-### WooCommerce Workflows
+### Remaining WooCommerce Acceptance
 
-- Shipping zones, methods, and rates.
-- Tax configuration.
-- Demonstration discount coupons.
-- Guest and account-based shopping scenarios.
-- Cart and checkout workflows.
-- Order administration and lifecycle verification.
-- Restricted transactional email testing.
+- Additional negative checkout scenarios and cancellation acceptance.
+- Formal review of the classic checkout choice against the block-first requirement.
+- Restricted staging email transport and inbox verification.
 
-Checkout and order testing will use approved, access-restricted environments with synthetic data. No real customer charging or live fulfillment is intended.
+Checkout and order testing uses synthetic data. No real customer charging or live fulfillment is intended.
 
 ### Custom WordPress Development
 
@@ -196,6 +209,7 @@ exports/
     woocommerce/               WooCommerce catalog sidebar configuration
 fixtures/
     catalog/                   Synthetic product catalog data
+    woocommerce/               Commerce and email configuration fixtures
 scripts/
     deployment/                Source packaging utilities
     local-setup/               Environment and installation utilities
@@ -302,10 +316,10 @@ Do not rerun the importer over a populated or partially imported catalog without
 ### Verify the Catalog
 
 ```powershell
-wp eval-file ".\scripts\qa\Test-Catalog.php"
+wp eval-file ".\scripts\qa\Test-Catalog.php" branch09
 ```
 
-The expected fixture inventory consists of 16 products and eight variations across four product categories.
+The expected fixture inventory consists of 16 products and eight variations across four product categories. Mode `branch09` verifies the current post-order inventory snapshot; mode `initial` verifies original import stock.
 
 ## Verification and Regression Testing
 
@@ -314,12 +328,22 @@ From the repository root:
 ```powershell
 . .\scripts\local-setup\Initialize-LocalEnvironment.ps1
 
-wp eval-file ".\scripts\qa\Test-Catalog.php"
+wp eval-file ".\scripts\qa\Test-Catalog.php" branch09
 
 .\scripts\qa\Test-StorefrontPages.ps1
 
 .\scripts\qa\Test-NavigationAccessibility.ps1
+
+wp eval-file scripts/qa/Test-StoreRegression.php
+wp eval-file scripts/qa/Test-Checkout.php
+wp eval-file scripts/qa/Test-AccountWorkflows.php
+wp eval-file scripts/qa/Test-OrderWorkflows.php
+wp eval-file scripts/qa/Test-TransactionalEmail.php
+.\scripts\qa\Test-CommerceAccessibility.ps1
+.\scripts\qa\Test-WordPressEnvironment.ps1
 ```
+
+See `scripts/qa/README.md` for prerequisites, snapshot assumptions and local-only email capture instructions.
 
 The current development milestone has successfully completed:
 
@@ -335,6 +359,14 @@ The current development milestone has successfully completed:
 | Elementor storefront regression | 5/5 pages passed |
 | Navigation page availability | 16/16 pages passed |
 | Contact form browser checks | 7/7 passed |
+| Store configuration regression | 61 assertions passed |
+| Checkout configuration | 15 assertions passed |
+| Account configuration and capabilities | 21 assertions passed |
+| Order workflow verification | Utility passed |
+| Commerce HTTP smoke checks | 4/4 passed |
+| Branch 11 regression suite | 10 utilities passed before final header correction |
+| Final email and checkout targeted checks | Passed |
+| Browser email capture | Password reset and order details captured locally |
 
 These results represent local development verification. They do not establish comprehensive accessibility compliance, production readiness, or complete requirements acceptance.
 
@@ -345,8 +377,10 @@ The following work remains outstanding:
 - Additional Finish and Size storefront filter controls.
 - Product imagery, alternative text, and image provenance records.
 - Final storefront and product presentation refinement.
-- Actual email transport verification.
-- Complete WooCommerce store settings and checkout configuration.
+- Actual SMTP, inbox delivery and full email-content verification.
+- Remaining checkout negative scenarios, cancellation acceptance and formal classic checkout deviation review.
+- Public demonstration checkout and email containment safeguards before hosted release.
+- Local performance optimization (slow shop response observed).
 - Comprehensive accessibility and security auditing.
 - Independent clean-install reproducibility verification.
 - Automated restoration of database-backed presentation settings.

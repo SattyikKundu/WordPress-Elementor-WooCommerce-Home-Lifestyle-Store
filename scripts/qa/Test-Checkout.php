@@ -24,10 +24,10 @@ foreach (WC()->payment_gateways()->payment_gateways() as $gateway) { $actual[$ga
 ksort($actual); $expected = $f['gateways']; ksort($expected);
 hls_checkout_check($results, 'Gateway policy', $actual, $expected);
 foreach ($f['cod'] as $key => $value) { hls_checkout_check($results, 'COD ' . $key, get_option('woocommerce_cod_settings', [])[$key] ?? null, $value); }
-// Verify registration and callback without sending email.
+// Verify interception and fail-closed rejection without sending email.
 $guard = has_filter('pre_wp_mail', 'hls_local_suppress_mail');
-hls_checkout_check($results, 'Mail guard registered', $guard !== false, true);
-if ($guard !== false) { hls_checkout_check($results, 'Mail guard short circuit', hls_local_suppress_mail(null, []), true); }
+hls_checkout_check($results, 'Mail guard registered', $guard === PHP_INT_MAX && function_exists('hls_mail_local') && hls_mail_local(), true);
+if ($guard !== false) { hls_checkout_check($results, 'Mail guard rejects empty recipient', hls_local_suppress_mail(null, []), false); }
 WP_CLI::log('Passed: ' . $results['passed'] . '; Failed: ' . $results['failed']);
 if ($results['failed'] || $results['passed'] !== 15) { WP_CLI::error('Checkout verification failed or incomplete.'); }
 WP_CLI::success('Checkout configuration verified; browser and transport evidence are separate.');
