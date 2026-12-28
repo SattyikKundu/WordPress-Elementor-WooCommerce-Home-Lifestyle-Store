@@ -1,0 +1,8 @@
+{
+  "woocommerce_email_from_name": "Home & Lifestyle Essentials",
+  "woocommerce_email_from_address": "admin@example.test",
+  "admin_email": "admin@example.test",
+  "admin_notifications": ["new_order", "cancelled_order", "failed_order"],
+  "transport": "local-metadata-capture",
+  "allowed_recipients": ["admin@example.test", "customer@example.test", "jordan.customer@example.test", "manager@example.test"]
+}
