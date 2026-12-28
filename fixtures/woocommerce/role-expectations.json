@@ -1,0 +1,25 @@
+{
+  "hls_demo_customer": {
+    "role": "customer",
+    "capabilities": {
+      "read": true,
+      "edit_products": false,
+      "edit_shop_orders": false,
+      "manage_options": false,
+      "activate_plugins": false,
+      "switch_themes": false
+    }
+  },
+  "hls_demo_manager": {
+    "role": "shop_manager",
+    "capabilities": {
+      "read": true,
+      "edit_products": true,
+      "edit_shop_orders": true,
+      "manage_woocommerce": true,
+      "manage_options": false,
+      "activate_plugins": false,
+      "switch_themes": false
+    }
+  }
+}
