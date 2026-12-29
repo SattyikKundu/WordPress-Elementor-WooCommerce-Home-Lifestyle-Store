@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HLS Demo Contact
  * Description: Validated demonstration contact form with isolated local test delivery.
- * Version: 0.1.0
+ * Version: 0.1.1
  * License: GPL-2.0-or-later
  */
 if (!defined('ABSPATH')) { exit; }
@@ -26,10 +26,6 @@ function hls_demo_contact_form() {
     return ob_get_clean();
 }
 add_shortcode('hls_demo_contact','hls_demo_contact_form');
-// Capture only this form's fixed test recipient in memory; never send external mail.
-function hls_demo_contact_capture($pre, $mail) {
-    return $mail['to'] === 'contact@example.test' && $mail['subject'] === 'HLS demo contact';
-}
 // Validate scalar fields and nonce before invoking the isolated mail transport.
 function hls_demo_contact_submit() {
     if (wp_get_environment_type() !== 'local' || ($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') { wp_die('Unavailable', '', array('response'=>403)); }
@@ -43,10 +39,12 @@ function hls_demo_contact_submit() {
     $message = sanitize_textarea_field($values['hls_message']);
     $status = 'invalid';
     if ($name !== '' && strlen($name)<=100 && strlen($email)<=254 && is_email($email) && $message!=='' && strlen($message)<=2000) {
-        // Short-circuit wp_mail for this call only; no submitted content is persisted.
-        add_filter('pre_wp_mail','hls_demo_contact_capture',PHP_INT_MAX,2);
-        try { $status = wp_mail('contact@example.test','HLS demo contact',"$name\n$email\n$message") ? 'ok' : 'failed'; }
-        finally { remove_filter('pre_wp_mail','hls_demo_contact_capture',PHP_INT_MAX); }
+        // Require the central local guard; never override its result or send externally.
+        if (function_exists('hls_mail_local') && hls_mail_local() && has_filter('pre_wp_mail', 'hls_local_suppress_mail') === PHP_INT_MAX) {
+            $status = wp_mail('admin@example.test', 'HLS demo contact', "$name\n$email\n$message") ? 'ok' : 'failed';
+        } else {
+            $status = 'failed';
+        }
     }
     $page = get_page_by_path('contact');
     wp_safe_redirect(add_query_arg('hls_contact',$status,$page ? get_permalink($page) : home_url('/')));
