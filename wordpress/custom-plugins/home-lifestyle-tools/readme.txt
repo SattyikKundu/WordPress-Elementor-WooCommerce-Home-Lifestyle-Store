@@ -1,0 +1,2 @@
+Home & Lifestyle Tools 0.1.0
+Activate with WooCommerce installed. Settings > Home & Lifestyle Tools controls the administrator status module. Disabled by default. Deactivation retains settings and does not delete products or orders. Product and checkout modules are reserved for later branches. Elementor Pro is not required. No HPOS compatibility declaration is made until relevant integration is verified.

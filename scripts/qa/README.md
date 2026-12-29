@@ -29,3 +29,7 @@ Run `wp eval-file scripts/qa/Test-AccountWorkflows.php` and `wp eval-file script
 Run `wp eval-file scripts/qa/Test-TransactionalEmail.php` after installing the local-only guard and applying `Configure-LocalEmail.php`. This utility writes three synthetic metadata records and exercises seven rejected messages, including multiline headers, unauthorized sender/reply-to addresses, CC and BCC. Capture is outside the web root and repository at `C:/laragon/hls-private-mail/capture.jsonl`. Do not deploy the guard to staging or production. Checkout now checks fail-closed rejection rather than simulated unconditional success. Local capture is not SMTP acceptance or inbox delivery. Account generation settings remain unchanged.
 
 Guard version 0.2.1 normalizes multiline header strings and array entries and permits approved synthetic sender/reply-to addresses. Browser password-reset and order-details capture were verified locally; SMTP and inbox delivery remain untested.
+
+## Branch 12 custom plugin core
+
+Run `wp eval-file scripts/qa/Test-CustomPluginCore.php` with both custom plugins active. Verify settings access and module toggling in the browser. Contact now uses the existing central guard and synthetic admin recipient; no second mail override. No actual SMTP delivery is tested.
